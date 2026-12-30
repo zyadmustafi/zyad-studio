@@ -36,7 +36,7 @@ selectDomain('security');
 const consoleOutput=$('#terminal-output'), termInput=$('#terminal-input');
 const outputs={
  help:'help · whoami · skills · projects · clear',
- whoami:L('Zyad Mustafi · Étudiant en master de cybersécurité, ENSA Marrakech.','Zyad Mustafi · Cybersecurity master’s student, ENSA Marrakech.'),
+ whoami:L('Zyad Mustafi · Élève ingénieur en cybersécurité, ENSA Marrakech.','Zyad Mustafi · Cybersecurity engineering student, ENSA Marrakech.'),
  skills:L('Défense réseau · analyse DNS · IA locale · Python et tests · simulation quantitative.','Network defense · DNS analysis · local AI · Python and testing · quantitative simulation.'),
  projects:L('Test d’injection de prompt (résultats réels) · Trace Lab et Cyber Lab 2.0 (démos fictives).','Prompt injection test (real results) · Trace Lab and Cyber Lab 2.0 (synthetic demos).')
 };

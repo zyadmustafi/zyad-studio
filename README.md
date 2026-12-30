@@ -1,6 +1,6 @@
 # ZYAD / Studio
 
-Portfolio de Zyad Mustafi, étudiant en master de cybersécurité à l’ENSA Marrakech. Projet avec résultats réels : [test d’injection de prompt sur une IA locale](https://github.com/zyadmustafi/test-prompt-injection).
+Portfolio de Zyad Mustafi, élève ingénieur en cybersécurité à l’ENSA Marrakech. Projet avec résultats réels : [test d’injection de prompt sur une IA locale](https://github.com/zyadmustafi/test-prompt-injection).
 
 Contact : zyadmustafi.pro@gmail.com
 
